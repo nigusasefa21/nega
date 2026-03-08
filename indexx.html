@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .con{
+            width: 100%;
+            grid-template-areas: 
+            "header header""nav main"
+            "footer footer";
+            display: grid;
+        }
+
+        header{
+         border: solid yellow;
+         grid-area: header;
+         height: 80%;
+         margin: 5px;
+         text-align: center;                }
+        
+        nav{
+         border:solid red ;
+         grid-area: nav;
+         width:80%;   
+         margin: 9px;
+         }
+        main{
+        border:solid blue ;
+        grid-area: main;
+        height: 90vh;
+        margin: 9px;
+        text-align:center;
+        }
+        
+        footer{
+       border:solid green;
+       grid-area: footer;
+       margin: 5px;
+       height: 70%;
+       overflow: scroll;
+       text-align: center;
+        }
+      .innner{
+       border:solid tomato;
+       height: 86vh;
+       margin: 10px;
+       text-align: center;
+   }
+
+</style>
+</head>
+<body>
+      <div class="con">
+       <header>Div one</header>
+       <nav> 
+        <li> <a href="index.html" target="_top">
+        </a>index.html</li>
+        <li><a href=""></a>ooo</li>
+        <li><a href=""></a>uuu</li>
+        </nav>
+    <main> 
+            <div class="innner">frame
+            <!-- <iframe src="index.html"  -->
+            frameborder="0"> </iframe> 
+           </div>
+           Div
+    </main>
+    <footer>footer div</footer>
+    </div>
+</body>
+</html>
